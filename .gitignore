@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+
+# Keep repo metadata
+!.gitignore
+
+# Keep source + docs
+!batch_drawing.py
+!test_drawing.py
+!README.md
+
+# Keep README-linked sample images (and required parent folders)
+!abc_0000_img_v00/
+abc_0000_img_v00/*
+!abc_0000_img_v00/00000957/
+abc_0000_img_v00/00000957/*
+!abc_0000_img_v00/00000957/00000957_a741c7966d2c40a8a511263e_pdf_003.png
+!abc_0000_img_v00/00000984/
+abc_0000_img_v00/00000984/*
+!abc_0000_img_v00/00000984/00000984_0dd1386597104265ab67e6cf_pdf_007.png
